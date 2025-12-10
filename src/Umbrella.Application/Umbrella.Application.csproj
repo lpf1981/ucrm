@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Umbrella</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Systems\DepartmentAppService.cs" />
+    <Compile Remove="Systems\SecurityLogAppService.cs" />
+    <Compile Remove="Systems\TemplateAppService.cs" />
+    <Compile Remove="Systems\TemplatePageAppService.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 引用 ASP.NET Core 共享框架（包含 Http、Routing 等） -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\utility\Umbrella.Tools\Umbrella.Tools.csproj" />
+    <ProjectReference Include="..\Umbrella.Domain\Umbrella.Domain.csproj" />
+    <ProjectReference Include="..\Umbrella.Application.Contracts\Umbrella.Application.Contracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AlipaySDKNet.Core" Version="4.6.398" />
+    <PackageReference Include="EPPlus" Version="7.4.2" />
+    <PackageReference Include="IdentityModel" Version="7.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.11" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.10" />
+    <PackageReference Include="SkiaSharp" Version="3.119.0" />
+    <PackageReference Include="Svg.Skia" Version="3.0.3" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.2.0" />
+    <PackageReference Include="TopSdk.Core" Version="2019.4.21.3" />
+    <PackageReference Include="Volo.Abp.Identity.AspNetCore" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Application" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Application" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Application" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.Account.Application" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.Identity.Application" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Application" Version="8.2.1" />
+  </ItemGroup>
+
+</Project>

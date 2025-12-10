@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Umbrella</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Systems\CreateDepartmentDto.cs" />
+    <Compile Remove="Systems\CreateTemplateDto.cs" />
+    <Compile Remove="Systems\CreateTemplatePageDto.cs" />
+    <Compile Remove="Systems\DepartmentDto.cs" />
+    <Compile Remove="Systems\DepartmentRequestDto.cs" />
+    <Compile Remove="Systems\IDepartmentAppService.cs" />
+    <Compile Remove="Systems\ITemplateAppService.cs" />
+    <Compile Remove="Systems\ITemplatePageAppService.cs" />
+    <Compile Remove="Systems\PagedTemplateDto.cs" />
+    <Compile Remove="Systems\PagedTemplatePageDto.cs" />
+    <Compile Remove="Systems\TemplateDto.cs" />
+    <Compile Remove="Systems\TemplatePageDto.cs" />
+    <Compile Remove="UmbrellaCacheConsts.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Umbrella.Domain.Shared\Umbrella.Domain.Shared.csproj" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http.Features" Version="2.3.0" />
+    <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="8.0.16" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Application.Contracts" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Application.Contracts" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Application.Contracts" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.Identity.Application.Contracts" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.Account.Application.Contracts" Version="8.2.1" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Application.Contracts" Version="8.2.1" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+{
+  "culture": "zh-Hant",
+  "texts": {
+    "MyAccount": "我的賬戶",
+    "SamplePageMessage": "Crm 模塊的示例頁面",
+    "Permission:.CustomerManagement": "客户管理",
+    "Finance:ContractCreate": "创建合同",
+    "Finance:ReceivablePlanCreate": "回款计划"
+  }
+}

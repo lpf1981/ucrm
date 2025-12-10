@@ -1,0 +1,66 @@
+{
+  "id": "66cbf676-de24-4979-af19-87ead9eceb7d",
+  "template": "app",
+  "versions": {
+    "AbpFramework": "8.2.1",
+    "AbpStudio": "0.7.6"
+  },
+  "modules": {
+    "Umbrella": {
+      "path": "Umbrella.abpmdl"
+    },
+    "Umbrella.Shop": {
+      "path": "modules/Umbrella.Shop.abpmdl"
+    },
+    "Umbrella.Ai": {
+      "path": "modules/Ai/Umbrella.Ai.abpmdl"
+    },
+    "Umbrella.Cms": {
+      "path": "modules/CMS/Umbrella.Cms.abpmdl"
+    },
+    "Umbrella.Crm": {
+      "path": "modules/CRM/Umbrella.Crm.abpmdl"
+    },
+    "Umbrella.Notification": {
+      "path": "modules/Notification/Umbrella.Notification.abpmdl"
+    },
+    "Umbrella.Mp": {
+      "path": "modules/Wxmp/Umbrella.Mp.abpmdl"
+    },
+    "Umbrella.ERP": {
+      "path": "modules/ERP/Umbrella.ERP.abpmdl"
+    },
+    "Umbrella.WMS": {
+      "path": "modules/WMS/Umbrella.WMS.abpmdl"
+    },
+    "Umbrella.BPM": {
+      "path": "modules/BPM/Umbrella.BPM.abpmdl"
+    }
+  },
+  "runProfiles": {
+    "Default": {
+      "path": "etc/abp-studio/run-profiles/Default.abprun.json"
+    }
+  },
+  "options": {
+    "httpRequests": {
+      "ignoredUrls": [
+        "^/metrics$"
+      ]
+    }
+  },
+  "creatingStudioConfiguration": {
+    "template": "app",
+    "createdAbpStudioVersion": "0.7.6",
+    "tiered": "false",
+    "uiFramework": "mvc",
+    "databaseProvider": "ef",
+    "databaseManagementSystem": "mysql",
+    "separateTenantSchema": "false",
+    "theme": "leptonx-lite",
+    "themeStyle": "",
+    "mobileFramework": "none",
+    "publicWebsite": "false",
+    "socialLogin": ""
+  }
+}

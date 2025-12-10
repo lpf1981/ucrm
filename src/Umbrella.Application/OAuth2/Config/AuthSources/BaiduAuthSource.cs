@@ -1,0 +1,40 @@
+﻿using Umbrella.OAuth2.Enums;
+
+namespace Umbrella.OAuth2.Config
+{
+    /// <summary>
+    /// 百度开放平台
+    /// </summary>
+    public class BaiduAuthSource : IAuthSource
+    {
+        public string Authorize()
+        {
+            return "https://openapi.baidu.com/oauth/2.0/authorize";
+        }
+
+        public string AccessToken()
+        {
+            return "https://openapi.baidu.com/oauth/2.0/token";
+        }
+
+        public string UserInfo()
+        {
+            return "https://openapi.baidu.com/rest/2.0/passport/users/getInfo";
+        }
+
+        public string Revoke()
+        {
+            return "https://openapi.baidu.com/rest/2.0/passport/auth/revokeAuthorization";
+        }
+
+        public string Refresh()
+        {
+            return "https://openapi.baidu.com/oauth/2.0/token";
+        }
+
+        public string GetName()
+        {
+            return DefaultAuthSourceTypes.BAIDU.ToString();
+        }
+    }
+}

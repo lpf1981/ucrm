@@ -1,0 +1,141 @@
+﻿using System;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Text.Json.Serialization;
+using Umbrella.Tools;
+using Volo.Abp.Domain.Entities.Auditing;
+using Volo.Abp.Localization;
+
+namespace Umbrella.Systems
+{
+    [Serializable]
+    [Table("U_Language")]
+    public class Language : FullAuditedEntity<Guid>, ILanguageInfo
+    {
+        public Language()
+        {
+        }
+        [JsonConstructor]
+        public Language(Guid id)
+        {
+            Id = id;
+        }
+        public Language(
+            Guid id,
+            string cultureName,
+            string uiCultureName,
+            string displayName,
+            string flagIcon,
+            bool isEnabled,
+            bool isDefault
+        ) : base(id)
+        {
+            SetCultureName(cultureName);
+            SetUiCultureName(uiCultureName);
+            SetDisplayName(displayName);
+            SetFlagIcon(flagIcon);
+            SetEnabled(isEnabled);
+            SetDefault(isDefault);
+        }
+
+        /// <summary>
+        /// 语言名称
+        /// </summary>
+        [StringLength(254, ErrorMessage = "【{0}】不能超过{1}字符长度")]
+        public string CultureName { get; private set; }
+
+        /// <summary>
+        /// Ui语言名称
+        /// </summary>
+        [StringLength(254, ErrorMessage = "【{0}】不能超过{1}字符长度")]
+        public string UiCultureName { get; private set; }
+
+        /// <summary>
+        /// 显示名称
+        /// </summary>
+        [StringLength(254, ErrorMessage = "【{0}】不能超过{1}字符长度")]
+        public string DisplayName { get; private set; }
+
+        /// <summary>
+        /// 图标
+        /// </summary>
+        [StringLength(254, ErrorMessage = "【{0}】不能超过{1}字符长度")]
+        public string FlagIcon { get; private set; }
+
+        /// <summary>
+        /// 是否启用
+        /// </summary>
+        public bool IsEnabled { get; private set; }
+
+        /// <summary>
+        /// 是否默认语言
+        /// </summary>
+        public bool IsDefault { get; private set; }
+
+        /// <summary>
+        /// 设置语言名称
+        /// </summary>        
+        private void SetCultureName(string cultureName)
+        {
+            Guard.NotNullOrWhiteSpace(cultureName, nameof(cultureName), 128, 0);
+            CultureName = cultureName;
+        }
+
+        /// <summary>
+        /// 设置Ui语言名称
+        /// </summary>        
+        private void SetUiCultureName(string uiCultureName)
+        {
+            Guard.NotNullOrWhiteSpace(uiCultureName, nameof(uiCultureName), 128, 0);
+            UiCultureName = uiCultureName;
+        }
+
+        /// <summary>
+        /// 设置显示名称
+        /// </summary>        
+        private void SetDisplayName(string displayName)
+        {
+            Guard.NotNullOrWhiteSpace(displayName, nameof(displayName), 128, 0);
+            DisplayName = displayName;
+        }
+
+        /// <summary>
+        /// 设置图标
+        /// </summary>        
+        private void SetFlagIcon(string flagIcon)
+        {
+            FlagIcon = flagIcon;
+        }
+
+        private void SetEnabled(bool isEnabled)
+        {
+            IsEnabled = isEnabled;
+        }
+
+        /// <summary>
+        /// 更新语言
+        /// </summary> 
+        public void Update(
+            string cultureName,
+            string uiCultureName,
+            string displayName,
+            string flagIcon,
+            bool isEnabled = true,
+            bool isDefault = false
+        )
+        {
+            SetCultureName(cultureName);
+            SetUiCultureName(uiCultureName);
+            SetDisplayName(displayName);
+            SetFlagIcon(flagIcon);
+            SetEnabled(isEnabled);
+            SetDefault(isDefault);
+        }
+
+
+        public void SetDefault(bool isDefault)
+        {
+            IsDefault = isDefault;
+        }
+    }
+}

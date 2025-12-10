@@ -1,0 +1,54 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "Umbrella.Crm.Domain.Shared": {
+      "path": "src/Umbrella.Crm.Domain.Shared/Umbrella.Crm.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Umbrella.Crm.Domain": {
+      "path": "src/Umbrella.Crm.Domain/Umbrella.Crm.Domain.abppkg",
+      "folder": "src"
+    },
+    "Umbrella.Crm.Application.Contracts": {
+      "path": "src/Umbrella.Crm.Application.Contracts/Umbrella.Crm.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Umbrella.Crm.Application": {
+      "path": "src/Umbrella.Crm.Application/Umbrella.Crm.Application.abppkg",
+      "folder": "src"
+    },
+    "Umbrella.Crm.EntityFrameworkCore": {
+      "path": "src/Umbrella.Crm.EntityFrameworkCore/Umbrella.Crm.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Umbrella.Crm.HttpApi": {
+      "path": "src/Umbrella.Crm.HttpApi/Umbrella.Crm.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Umbrella.Crm.HttpApi.Client": {
+      "path": "src/Umbrella.Crm.HttpApi.Client/Umbrella.Crm.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Umbrella.Crm.TestBase": {
+      "path": "test/Umbrella.Crm.TestBase/Umbrella.Crm.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Umbrella.Crm.EntityFrameworkCore.Tests": {
+      "path": "test/Umbrella.Crm.EntityFrameworkCore.Tests/Umbrella.Crm.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Umbrella.Crm.Domain.Tests": {
+      "path": "test/Umbrella.Crm.Domain.Tests/Umbrella.Crm.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Umbrella.Crm.Application.Tests": {
+      "path": "test/Umbrella.Crm.Application.Tests/Umbrella.Crm.Application.Tests.abppkg",
+      "folder": "test"
+    }
+  }
+}
